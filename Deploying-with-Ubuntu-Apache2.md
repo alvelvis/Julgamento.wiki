@@ -14,7 +14,7 @@ $ cd /var/www
 $ sudo git clone https://github.com/alvelvis/Julgamento --recursive
 ```
 
-3) Install the needed packages and give the golder permission to Apache:
+3) Install the needed packages and give Apache the folder ownership:
 
 ```
 $ cd Julgamento
