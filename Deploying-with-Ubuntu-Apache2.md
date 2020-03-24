@@ -11,7 +11,7 @@ $ sudo apt-get install apache2
 
 ```
 $ cd /var/www
-$ sudo git clone https://github.com/alvelvis/Julgamento
+$ sudo git clone https://github.com/alvelvis/Julgamento --recursive
 ```
 
 3) Install the needed packages and give the golder permission to Apache:
