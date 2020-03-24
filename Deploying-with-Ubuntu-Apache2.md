@@ -14,11 +14,12 @@ $ cd /var/www
 $ sudo git clone https://github.com/alvelvis/Julgamento
 ```
 
-3) Install the needed packages:
+3) Install the needed packages and give the golder permission to Apache:
 
 ```
 $ cd Julgamento
 $ sudo sh install_julgamento.sh
+$ sudo chown www-data .
 ```
 
 3) Configure Julgamento virtual host inside Apache2, creating a new file and pasting the text that follows the command inside it (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save the file). Remember to edit the line `ServerName`.
