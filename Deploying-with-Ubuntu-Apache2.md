@@ -89,7 +89,7 @@ $ sudo htpasswd -c /etc/apache2/.htpasswd USERNAME
 $ sudo htpasswd /etc/apache2/.htpasswd USERNAME
 ```
 
-4) Edit Julgamento virtual host file, adding the text that follows the command inside the `<Directory /var/www/Julgamento>` tag (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save the file):
+4) Edit Julgamento virtual host file, adding the text that follows the command inside the `<Directory /var/www/Julgamento>` block (Shortcuts: Ctrl+W inside `nano` editor to search, Ctrl+X to save the file):
 
 ```
 $ sudo nano /etc/apache2/sites-available/julgamento.conf
